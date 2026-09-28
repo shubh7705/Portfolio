@@ -13,10 +13,10 @@ const achievements = [
     title: 'Competitive Programming',
     detail:
       'Solved 400+ coding problems across CodeChef, LeetCode, and GeeksforGeeks; achieved a maximum CodeChef rating of 1614 (3-Star).',
-    badge: 'CodeChef 3★ (1614)',
+    badge: 'CodeChef 3-Star (1614)',
   },
   {
-    title: 'Resource Management Lead — E-Summit',
+    title: 'Resource Management Lead, E-Summit',
     detail:
       'Led a 15+ member Resource Management Team at E-Summit, IIIT Nagpur, coordinating resource planning, logistics, and vendor management for a 500+ attendee entrepreneurship event.',
     badge: '500+ Attendees',
@@ -37,7 +37,7 @@ export default function About() {
             I am a Computer Science undergraduate at <strong className="text-slate-900 dark:text-slate-100 font-semibold">IIIT Nagpur</strong> with a strong focus on Generative AI, Multi-LLM Orchestration, and High-Performance Backend Engineering.
           </p>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed text-sm transition-colors">
-            I enjoy exploring the intersection of distributed systems and machine learning — from implementing Transformer architectures from scratch in PyTorch to building multi-agent RAG pipelines that automate complex code intelligence tasks.
+            My work focuses on the intersection of distributed systems and machine learning, implementing Transformer architectures from scratch in PyTorch and building multi-agent RAG pipelines that automate complex code intelligence tasks.
           </p>
 
           {/* Education Card */}
@@ -57,7 +57,7 @@ export default function About() {
                 <span className="inline-block rounded bg-accent/10 px-2.5 py-1 font-mono text-xs font-semibold text-accent border border-accent/30">
                   CGPA: 7.76
                 </span>
-                <p className="text-xs font-mono text-slate-500 mt-1.5">2023 – 2027</p>
+                <p className="text-xs font-mono text-slate-500 mt-1.5">2023 - 2027</p>
               </div>
             </div>
 
@@ -83,7 +83,7 @@ export default function About() {
         {/* Leadership & Achievements */}
         <div className="space-y-4 lg:col-span-5">
           <h3 className="font-mono text-sm text-slate-700 dark:text-slate-300 font-semibold mb-2 transition-colors">
-            🏆 Leadership &amp; Achievements
+            Leadership &amp; Achievements
           </h3>
 
           {achievements.map((ach) => (

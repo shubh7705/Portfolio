@@ -35,13 +35,8 @@ const socials = [
 export default function Hero() {
   return (
     <section id="top" className="section relative flex min-h-[92vh] flex-col justify-center pt-24 pb-16">
-      {/* Background ambient lighting */}
-      <div className="pointer-events-none absolute inset-0 -z-10 flex items-center justify-center overflow-hidden">
-        <div className="h-[380px] w-[550px] rounded-full bg-accent/10 blur-[130px]" />
-      </div>
-
       <div className="flex flex-col gap-6">
-        <div className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1 text-xs font-mono text-accent w-fit">
+        <div className="inline-flex items-center gap-2 rounded-md border border-accent/30 bg-accent/10 px-3.5 py-1 text-xs font-mono text-accent w-fit">
           <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
           <span>Available for AI/ML &amp; Backend Roles</span>
         </div>

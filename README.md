@@ -1,9 +1,9 @@
-# Shubham Jadhav — Portfolio
+# Shubham Jadhav | Portfolio
 
 Personal portfolio website with a React frontend and a FastAPI backend.
 
 - **Frontend:** React 18 + Vite + Tailwind CSS (deployed on Vercel)
-- **Backend:** FastAPI — serves project data (`GET /api/projects`), contact form via Gmail SMTP (`POST /api/contact`), health check (`GET /api/health`) (deployed on Render)
+- **Backend:** FastAPI: serves project data (`GET /api/projects`), contact form via Gmail SMTP (`POST /api/contact`), health check (`GET /api/health`) (deployed on Render)
 
 ## Project Structure
 

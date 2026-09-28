@@ -43,7 +43,7 @@ PROJECTS = [
         "description": (
             "A 15M-parameter decoder-only Transformer built from scratch in PyTorch using "
             "multi-head self-attention, RoPE embeddings, causal masking, LayerNorm, and "
-            "autoregressive text generation — trained on 8M+ tokens."
+            "autoregressive text generation, trained on 8M+ tokens."
         ),
         "github_url": "https://github.com/shubh7705/TorchGPT",
         "highlights": [
@@ -54,6 +54,25 @@ PROJECTS = [
         "tech": [
             "Python", "PyTorch", "CUDA", "NumPy",
             "TensorBoard", "SentencePiece", "Mixed Precision Training",
+        ],
+    },
+    {
+        "id": 4,
+        "name": "WatchWise (Movie Discovery & Social Platform)",
+        "description": (
+            "A full-stack movie discovery, review, and recommendation platform with dynamic TMDb "
+            "metadata synchronization, personalized content-based feeds, and community discussion features."
+        ),
+        "github_url": "https://github.com/shubh7705/WatchWise",
+        "live_url": "https://watch-wise.vercel.app/",
+        "highlights": [
+            "Architected a full-stack movie recommendation and community platform with Django REST Framework (object-oriented backend design) and React (Vite), serving 40+ curated films with dynamic TMDb metadata sync and content-based, genre-weighted personalized feeds",
+            "Built a custom Python CLI ingestion pipeline that parses plaintext film lists, queries TMDb for posters/trailers, and auto-populates the catalog with duplicate prevention, cutting manual data-entry effort by 90%",
+            "Containerized the application with multi-stage Docker Compose on Linux, orchestrating a Gunicorn WSGI backend behind an Nginx reverse proxy for SPA routing, static asset caching, and single-command deployment",
+        ],
+        "tech": [
+            "React 19", "Vite", "Django REST Framework", "Python",
+            "PostgreSQL", "Docker", "Nginx", "TMDb API", "Gunicorn",
         ],
     },
 ]
