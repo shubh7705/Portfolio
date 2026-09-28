@@ -66,3 +66,8 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Agent & Assistant configuration
+AGENTS.md
+.agents/
+
