@@ -22,7 +22,7 @@ export default defineConfig({
   build: {
     minify: 'esbuild',
     esbuildMinifyOptions: {
-      keepNames: true,
+      keepNames: false,
     },
     chunkSizeWarningLimit: 500,
   },
