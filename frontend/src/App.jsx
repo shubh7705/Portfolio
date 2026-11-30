@@ -1,15 +1,17 @@
-import Navbar from './components/Navbar.jsx'
-import Hero from './components/Hero.jsx'
-import Skills from './components/Skills.jsx'
-import About from './components/About.jsx'
-import Projects from './components/Projects.jsx'
-import Contact from './components/Contact.jsx'
-import Footer from './components/Footer.jsx'
+import React from 'react';
+import Navbar from './components/Navbar.jsx';
+import Hero from './components/Hero.jsx';
+import Skills from './components/Skills.jsx';
+import Projects from './components/Projects.jsx';
+import About from './components/About.jsx';
+import Contact from './components/Contact.jsx';
+import Footer from './components/Footer.jsx';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-base font-sans">
+    <div className="min-h-screen font-sans overflow-x-hidden">
       <Navbar />
+
       <main>
         <Hero />
         <Skills />
@@ -17,7 +19,8 @@ export default function App() {
         <About />
         <Contact />
       </main>
+
       <Footer />
     </div>
-  )
+  );
 }
