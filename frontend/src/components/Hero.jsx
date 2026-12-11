@@ -98,7 +98,36 @@ export default function Hero() {
           </div>
 
           <div className="lg:col-span-5">
-            <p className="font-mono text-sm text-text-hero">B.Tech CSE, IIIT Nagpur · 2023 – 2027 · CGPA 7.76</p>
+            <aside aria-label="Engineer profile" className="card card--on-dark !p-0">
+              <div className="flex items-center justify-between border-b-2 border-ink bg-bg-cream px-5 py-3 font-mono text-xs text-ink">
+                <span className="font-bold uppercase tracking-wider">spec: engineer.json</span>
+                <span className="chip chip--idle !py-0.5 !px-2 !text-[10px]">UTF-8</span>
+              </div>
+              <div className="p-6 font-mono text-xs sm:text-sm space-y-2.5 text-ink">
+                <p className="text-text-ink-muted">&#123;</p>
+                <p className="pl-4">
+                  <span className="text-accent font-bold">"name":</span>{' '}
+                  <span>"Shubham Jadhav"</span>,
+                </p>
+                <p className="pl-4">
+                  <span className="text-accent font-bold">"institute":</span>{' '}
+                  <span>"IIIT Nagpur"</span>,
+                </p>
+                <p className="pl-4">
+                  <span className="text-accent font-bold">"degree":</span>{' '}
+                  <span>"B.Tech CSE"</span>,
+                </p>
+                <p className="pl-4">
+                  <span className="text-accent font-bold">"cgpa":</span>{' '}
+                  <span className="font-bold">7.76</span>,
+                </p>
+                <p className="pl-4">
+                  <span className="text-accent font-bold">"batch":</span>{' '}
+                  <span>"2023 – 2027"</span>
+                </p>
+                <p className="text-text-ink-muted">&#125;</p>
+              </div>
+            </aside>
           </div>
         </div>
       </div>
