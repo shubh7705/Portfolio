@@ -11,40 +11,18 @@ const coursework = [
 ];
 
 const milestones = [
-  {
-    stat: '400+',
-    label: 'DSA Problems Solved',
-    title: 'Competitive Programming',
-    detail:
-      'Solved 400+ coding problems across CodeChef, LeetCode, and GeeksforGeeks; achieved a maximum CodeChef rating of 1614 (3-Star).',
-    badge: 'CodeChef 3-Star',
-  },
-  {
-    stat: '1614',
-    label: 'CodeChef Max Rating',
-    title: 'Algorithmic Foundation',
-    detail:
-      'Consistent problem solving in graph theory, dynamic programming, and data structures under timed contest constraints.',
-    badge: '3-Star Rated',
-  },
-  {
-    stat: '500+',
-    label: 'Event Attendees',
-    title: 'Resource Management Lead, E-Summit',
-    detail:
-      'Led a 15+ member Resource Management Team at E-Summit, IIIT Nagpur, coordinating resource planning, logistics, and vendor management.',
-    badge: '15+ Team Lead',
-  },
+  { stat: '400+', label: 'Problems Solved' },
+  { stat: '1614', label: 'Max CodeChef Rating (3-Star)' },
 ];
 
 export default function About() {
   return (
     <section id="about" className="section-cream pt-4 pb-28">
       <div className="container-shell">
-        <p className="eyebrow mb-3">03 / Background</p>
+        <p className="eyebrow mb-3">04 / About</p>
         <div className="section-heading">
           <h2>About &amp; Credentials</h2>
-          <span className="section-counter">03 / ABOUT</span>
+          <span className="section-counter">04 / ABOUT</span>
         </div>
 
         <div className="grid gap-10 lg:grid-cols-12 items-start">
@@ -52,11 +30,10 @@ export default function About() {
           <div className="lg:col-span-6 space-y-6">
             <div className="max-w-prose space-y-4">
               <p className="text-lg text-ink leading-relaxed font-medium">
-                I am a Computer Science undergraduate at{' '}
-                <strong className="font-bold">IIIT Nagpur</strong> with a strong focus on Generative AI, Multi-LLM Orchestration, and High-Performance Backend Engineering.
+                I'm a Computer Science undergraduate at IIIT Nagpur (2023 – 2027) focused on generative AI, multi-LLM orchestration, and backend engineering. As an AI Intern at Protoplast Studio, I work on the Product R&D team building a multi-LLM gateway.
               </p>
               <p className="text-base text-text-ink-muted leading-relaxed">
-                My work focuses on the intersection of distributed systems and machine learning, implementing Transformer architectures from scratch in PyTorch and building multi-agent RAG pipelines that automate complex code intelligence tasks.
+                Outside work, I build projects to learn how things work underneath: a Transformer written from scratch in PyTorch, and a code retrieval system that combines vector search with dependency graphs.
               </p>
             </div>
 
@@ -101,9 +78,9 @@ export default function About() {
 
           {/* Right: Milestones & Stats */}
           <div className="lg:col-span-6 space-y-6">
-            <span className="eyebrow block">Verifiable Milestones</span>
+            <span className="eyebrow block">Achievements</span>
 
-            <div className="grid gap-6 sm:grid-cols-3">
+            <div className="grid gap-6 sm:grid-cols-2">
               {milestones.map((item) => (
                 <div key={item.label} className="card !p-5 flex flex-col justify-between">
                   <div>
@@ -114,11 +91,6 @@ export default function About() {
                       {item.label}
                     </div>
                   </div>
-                  <div className="mt-4 pt-3 border-t-2 border-ink">
-                    <span className="chip chip--idle !text-[10px] !py-0.5 !px-1.5">
-                      {item.badge}
-                    </span>
-                  </div>
                 </div>
               ))}
             </div>
@@ -127,20 +99,18 @@ export default function About() {
               <article className="card !p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <h3 className="text-lg font-semibold text-ink">Competitive Programming</h3>
-                  <span className="chip">CodeChef 3-Star (1614)</span>
                 </div>
                 <p className="text-sm text-text-ink-muted leading-relaxed">
-                  Solved 400+ coding problems across CodeChef, LeetCode, and GeeksforGeeks; achieved a maximum CodeChef rating of 1614 (3-Star).
+                  Solved 400+ coding problems across CodeChef, LeetCode, and GeeksforGeeks; reached a maximum CodeChef rating of 1614 (3-Star).
                 </p>
               </article>
 
               <article className="card !p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                  <h3 className="text-lg font-semibold text-ink">Resource Management Lead, E-Summit</h3>
-                  <span className="chip chip--ok">500+ Attendees</span>
+                  <h3 className="text-lg font-semibold text-ink">Resource Management Team, E-Summit IIIT Nagpur</h3>
                 </div>
                 <p className="text-sm text-text-ink-muted leading-relaxed">
-                  Led a 15+ member Resource Management Team at E-Summit, IIIT Nagpur, coordinating resource planning, logistics, and vendor management for a 500+ attendee entrepreneurship event.
+                  Led logistics and vendor coordination for 500+ attendees as part of a 15-member Resource Management Team.
                 </p>
               </article>
             </div>

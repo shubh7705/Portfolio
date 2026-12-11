@@ -14,7 +14,13 @@ export async function sendContactMessage(payload) {
   })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) {
-    throw new Error(data.detail || `Failed to send message (${res.status})`)
+    const detail = Array.isArray(data.detail)
+      ? data.detail.map(issue => issue.loc.slice(1).join('.') + ': ' + issue.msg).join('. ')
+      : data.detail
+    throw new Error(detail || `Failed to send message (${res.status})`)
+  }
+  if (data.status !== 'sent') {
+    throw new Error('Delivery could not be confirmed. Please email shubhamjadhav7705@gmail.com directly.')
   }
   return data
 }

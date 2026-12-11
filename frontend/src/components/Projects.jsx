@@ -3,104 +3,110 @@ import { fetchProjects } from '../lib/api.js';
 
 export const DEFAULT_PROJECTS = [
   {
-    id: 1,
-    featured: true,
-    name: 'Adaptive AI Assistant (Multi-LLM Gateway)',
-    architecture: '10-Stage Evaluation Gateway',
-    statusLabel: 'Production Gateway',
-    description:
-      'A Multi-LLM routing gateway with a 10-stage evaluation pipeline that dynamically selects Gemini, Llama, and DeepSeek models based on query complexity, reducing token cost by 85%.',
-    keyMetric: '85% Token Cost Reduction (Latency: 2.5s -> <50ms)',
-    metricBadge: '85% Cost Reduction',
-    limitations: [
-      'Requires active Redis cache broker for sub-50ms streaming response.',
-      'Upstream rate limits bound to Gemini API quota.',
+    "id": 1,
+    "featured": true,
+    "name": "Adaptive AI Assistant (Multi-LLM Gateway)",
+    "architecture": "10-Stage Routing Pipeline",
+    "statusLabel": "Multi-LLM Gateway",
+    "description": "A multi-LLM gateway built on FastAPI and LangGraph that unifies several language model services behind one API. A 10-stage routing and evaluation pipeline selects the model for each query, backed by Redis response caching, PostgreSQL conversation persistence, SSE streaming, and token and cache telemetry. Currently being prepared for production deployment.",
+    "keyMetric": "Up to 85% token cost reduction (internal evaluations)",
+    "limitations": [
+      "Requires active Redis cache broker for sub-50ms streaming response.",
+      "Upstream rate limits bound to Gemini API quota."
     ],
-    github_url: 'https://github.com/shubh7705/Adaptive-AI-Assistant',
-    highlights: [
-      'Designed 10-stage evaluation pipeline dynamically routing Gemini, Llama, and DeepSeek (85% token cost reduction)',
-      'Engineered asynchronous FastAPI backend with Redis caching reducing API latency by 90%+ (2.5s -> <50ms)',
-      'Developed scalable REST APIs with Server-Sent Events (SSE), PostgreSQL, and React/Next.js dashboard for real-time token streaming & analytics',
+    "github_url": "https://github.com/shubh7705/Adaptive-AI-Assistant",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "React",
+      "Next.js",
+      "JavaScript",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "LangChain",
+      "Google Gemini API",
+      "REST APIs",
+      "LangGraph",
+      "SSE"
     ],
-    tech: [
-      'Python', 'FastAPI', 'React', 'Next.js', 'JavaScript',
-      'PostgreSQL', 'Redis', 'Docker', 'LangChain', 'Google Gemini API',
-    ],
+    "secondaryMetric": "Cached-response latency: 2.5 s -> <50 ms"
   },
   {
-    id: 2,
-    featured: false,
-    name: 'GIT AI',
-    architecture: 'Multi-Agent RAG Code Intelligence',
-    statusLabel: 'Verified RAG',
-    description:
-      'Multi-agent AI platform built with LangGraph and LangChain to automate code reviews, repository understanding, security analysis, and software documentation across 20+ source files using a high-precision RAG pipeline.',
-    keyMetric: '85% Context Reduction (Issue Detection Coverage: +30%)',
-    metricBadge: '85% Context Reduction',
-    limitations: [
-      'ChromaDB vector embedding index bound to CPU memory during initial semantic chunking pass across large multi-file trees.',
+    "id": 2,
+    "featured": false,
+    "name": "CodeGraph AI: Graph-Augmented Code Retrieval",
+    "architecture": "Graph-Augmented RAG",
+    "statusLabel": "Code Retrieval",
+    "description": "A repository-level question-answering system that combines AST parsing, semantic vector search, and dependency graph traversal to return source-grounded answers. Tree-sitter parses code with method- and class-level chunking, and Qdrant similarity search, symbol matching, and graph traversal are fused at query time.",
+    "keyMetric": "~30% better answer relevance (internal evaluations)",
+    "limitations": [],
+    "github_url": "https://github.com/shubh7705/CodeGraphAI",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "React.js",
+      "Qdrant",
+      "Tree-sitter",
+      "Groq"
     ],
-    github_url: 'https://github.com/shubh7705/GIT-AI',
-    highlights: [
-      'Implemented RAG pipeline with semantic code chunking, MiniLM embeddings, and ChromaDB (85% context usage reduction)',
-      'Enhanced indexing and retrieval strategies, cutting latency by 70% and boosting issue detection coverage by 30%',
-      'Developed FastAPI backend services integrated with PostgreSQL to support model inference, experiment tracking, and REST APIs',
-    ],
-    tech: [
-      'Python', 'FastAPI', 'LangGraph', 'LangChain',
-      'ChromaDB', 'PostgreSQL', 'PyTorch', 'REST APIs',
-    ],
+    "secondaryMetric": "500+ code symbols indexed · 1,000+ graph nodes and relationships"
   },
   {
-    id: 3,
-    featured: false,
-    name: 'TorchGPT: Decoder-Only Transformer from Scratch',
-    architecture: '15M-Parameter Transformer',
-    statusLabel: '16.2 Perplexity',
-    description:
-      'A 15M-parameter decoder-only Transformer built from scratch in PyTorch using multi-head self-attention, RoPE embeddings, causal masking, LayerNorm, and autoregressive text generation, trained on 8M+ tokens.',
-    keyMetric: '16.2 Validation Perplexity (41% Lower Inference Latency)',
-    metricBadge: '16.2 Perplexity',
-    limitations: [
-      'Context window constrained to trained context length.',
-      'Autoregressive generation memory scales with sequence length without KV-cache pruning.',
+    "id": 3,
+    "featured": false,
+    "name": "TorchGPT: Decoder-Only Transformer from Scratch",
+    "architecture": "15M-Parameter Transformer",
+    "statusLabel": "16.2 Perplexity",
+    "description": "A 15M-parameter decoder-only Transformer implemented from scratch in PyTorch with multi-head self-attention, Rotary Positional Embeddings (RoPE), causal masking, and autoregressive text generation. Trained on 8M+ tokens, with comparisons across context lengths, positional encodings, and attention configurations.",
+    "keyMetric": "16.2 validation perplexity",
+    "limitations": [
+      "Context window constrained to trained context length.",
+      "Autoregressive generation memory scales with sequence length without KV-cache pruning."
     ],
-    github_url: 'https://github.com/shubh7705/TorchGPT',
-    highlights: [
-      'Trained on 8M+ tokens across multiple context lengths and attention configs, reaching 16.2 validation perplexity',
-      'Optimized inference using mixed precision, KV caching, and decoding strategies (41% lower latency, 34% GPU memory reduction)',
-      'Benchmarked multiple model configurations, documenting experimental results and performance trade-offs',
+    "github_url": "https://github.com/shubh7705/TorchGPT",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "NumPy",
+      "TensorBoard",
+      "SentencePiece",
+      "Mixed Precision Training"
     ],
-    tech: [
-      'Python', 'PyTorch', 'CUDA', 'NumPy',
-      'TensorBoard', 'SentencePiece', 'Mixed Precision Training',
-    ],
+    "secondaryMetric": "~41% lower inference latency and ~34% lower GPU memory with KV caching (own benchmarks)"
   },
   {
-    id: 4,
-    featured: false,
-    name: 'WatchWise (Movie Discovery & Social Platform)',
-    architecture: 'Full-Stack Recommendation App',
-    statusLabel: 'Live Deployed',
-    description:
-      'A full-stack movie discovery, review, and recommendation platform with dynamic TMDb metadata synchronization, personalized content-based feeds, and community discussion features.',
-    keyMetric: '90% Ingestion Effort Drop (40+ Curated Films)',
-    metricBadge: '90% Ingestion Drop',
-    limitations: [
-      'TMDb upstream rate limiting during automated batch CLI catalog ingestion requiring exponential backoff.',
+    "id": 4,
+    "featured": false,
+    "name": "WatchWise (Movie Discovery & Social Platform)",
+    "architecture": "Full-Stack Recommendation App",
+    "statusLabel": "Live Deployed",
+    "description": "A full-stack movie discovery, review, and recommendation platform with dynamic TMDb metadata synchronization, personalized content-based feeds, and community discussion features.",
+    "keyMetric": "90% Ingestion Effort Drop (40+ Curated Films)",
+    "metricBadge": "90% Ingestion Drop",
+    "limitations": [
+      "TMDb upstream rate limiting during automated batch CLI catalog ingestion requiring exponential backoff."
     ],
-    github_url: 'https://github.com/shubh7705/WatchWise',
-    live_url: 'https://watch-wise.vercel.app/',
-    highlights: [
-      'Architected a full-stack movie recommendation and community platform with Django REST Framework (object-oriented backend design) and React (Vite), serving 40+ curated films with dynamic TMDb metadata sync and content-based, genre-weighted personalized feeds',
-      'Built a custom Python CLI ingestion pipeline that parses plaintext film lists, queries TMDb for posters/trailers, and auto-populates the catalog with duplicate prevention, cutting manual data-entry effort by 90%',
-      'Containerized the application with multi-stage Docker Compose on Linux, orchestrating a Gunicorn WSGI backend behind an Nginx reverse proxy for SPA routing, static asset caching, and single-command deployment',
+    "github_url": "https://github.com/shubh7705/WatchWise",
+    "live_url": "https://watch-wise.vercel.app/",
+    "highlights": [
+      "Architected a full-stack movie recommendation and community platform with Django REST Framework (object-oriented backend design) and React (Vite), serving 40+ curated films with dynamic TMDb metadata sync and content-based, genre-weighted personalized feeds",
+      "Built a custom Python CLI ingestion pipeline that parses plaintext film lists, queries TMDb for posters/trailers, and auto-populates the catalog with duplicate prevention, cutting manual data-entry effort by 90%",
+      "Containerized the application with multi-stage Docker Compose on Linux, orchestrating a Gunicorn WSGI backend behind an Nginx reverse proxy for SPA routing, static asset caching, and single-command deployment"
     ],
-    tech: [
-      'React 19', 'Vite', 'Django REST Framework', 'Python',
-      'PostgreSQL', 'Docker', 'Nginx', 'TMDb API', 'Gunicorn',
-    ],
-  },
+    "tech": [
+      "React 19",
+      "Vite",
+      "Django REST Framework",
+      "Python",
+      "PostgreSQL",
+      "Docker",
+      "Nginx",
+      "TMDb API",
+      "Gunicorn"
+    ]
+  }
 ];
 
 export default function Projects() {
@@ -116,6 +122,8 @@ export default function Projects() {
         if (active && Array.isArray(data) && data.length > 0) {
           const merged = data.map((item) => {
             const def = DEFAULT_PROJECTS.find((d) => d.id === item.id) || {};
+            // Older API responses still contain the superseded resume copy.
+            if (def.secondaryMetric && !item.secondaryMetric) return def;
             return { ...def, ...item };
           });
           setProjects(merged);
@@ -157,15 +165,15 @@ export default function Projects() {
   return (
     <section id="projects" className="section-cream pt-4">
       <div className="container-shell">
-        <p className="eyebrow mb-3">02 / Featured Work</p>
+        <p className="eyebrow mb-3">03 / Projects</p>
         <div className="section-heading">
-          <h2>Model Cards &amp; Systems</h2>
-          <span className="section-counter">02 / PROJECTS</span>
+          <h2>Selected Projects</h2>
+          <span className="section-counter">03 / PROJECTS</span>
         </div>
 
         <div className="mb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 -mt-4">
           <p className="text-base text-text-ink-muted max-w-2xl leading-relaxed">
-            Technical model cards for multi-LLM routing gateways, agentic RAG architectures, and custom Transformer models.
+            Multi-LLM routing, graph-augmented code retrieval, and a Transformer built from scratch.
           </p>
           <a
             href="https://github.com/shubh7705"
@@ -221,6 +229,7 @@ export default function Projects() {
                   <div className="mt-5 border-2 border-ink bg-bg-cream p-3.5 font-mono text-xs text-ink">
                     <span className="font-bold uppercase text-accent">Key Metric: </span>
                     <span>{project.keyMetric}</span>
+                    {project.secondaryMetric && <span className="block">{project.secondaryMetric}</span>}
                   </div>
                 )}
 
@@ -265,6 +274,7 @@ export default function Projects() {
                       e.stopPropagation();
                       setActiveProject(project);
                     }}
+                    aria-label={`Details for ${project.name}`}
                     className="link-cta font-bold cursor-pointer"
                   >
                     <span>Details</span>
@@ -367,6 +377,7 @@ export default function Projects() {
                 <div className="border-2 border-ink bg-bg-cream p-3.5 font-mono text-xs text-ink">
                   <span className="font-bold uppercase text-accent">Verifiable Metric: </span>
                   <span>{activeProject.keyMetric}</span>
+                  {activeProject.secondaryMetric && <span className="block">{activeProject.secondaryMetric}</span>}
                 </div>
               )}
 
@@ -403,6 +414,7 @@ export default function Projects() {
               {activeProject.github_url && (
                 <a
                   href={activeProject.github_url}
+                  aria-label={`View ${activeProject.name} repository`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary !bg-bg-cream !text-ink"
@@ -414,6 +426,7 @@ export default function Projects() {
               {activeProject.live_url && (
                 <a
                   href={activeProject.live_url}
+                  aria-label={`Launch ${activeProject.name} live demo`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary"

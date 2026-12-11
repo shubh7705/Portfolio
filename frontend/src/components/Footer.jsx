@@ -9,16 +9,11 @@ export default function Footer() {
             Designed &amp; built by Shubham Pravin Jadhav
           </p>
           <p className="font-mono text-xs text-text-muted mt-1.5">
-            React · Tailwind CSS · FastAPI · PyTorch
+            React · Tailwind CSS · FastAPI
           </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-5">
-          <div className="chip chip--ok">
-            <span className="h-2 w-2 bg-ok-text status-dot-pulse" aria-hidden="true" />
-            <span>Systems Online</span>
-          </div>
-
           <a
             href="#top"
             className="link-cta font-mono text-xs uppercase tracking-wider"

@@ -30,17 +30,17 @@ export default function Contact() {
   return (
     <section id="contact" className="section-dark">
       <div className="container-shell">
-        <p className="eyebrow mb-3">04 / Contact</p>
+        <p className="eyebrow mb-3">05 / Contact</p>
         <div className="section-heading section-heading--dark">
           <h2>Connect &amp; Inquiries</h2>
-          <span className="section-counter">04 / CONTACT</span>
+          <span className="section-counter">05 / CONTACT</span>
         </div>
 
         <div className="grid gap-12 lg:grid-cols-12 items-start">
           {/* Left Column */}
           <div className="space-y-6 lg:col-span-5">
             <p className="text-lg leading-relaxed text-text-hero">
-              I am actively seeking software engineering internships, research opportunities, and collaborations in Generative AI, LLM systems, and high-performance backend development.
+              I'm currently an AI Intern at Protoplast Studio and open to further internship, research, and collaboration opportunities in generative AI, LLM systems, and backend development.
             </p>
             <p className="text-sm leading-relaxed text-text-muted">
               Whether you have a technical question regarding my architectures, want to discuss an open role, or explore a collaboration, feel free to drop a message.

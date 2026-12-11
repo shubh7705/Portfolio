@@ -39,7 +39,7 @@ export default function Hero() {
           <div className="lg:col-span-7 flex flex-col items-start gap-6">
             <div className="chip chip--ok">
               <span className="h-2 w-2 bg-ok-text status-dot-pulse" aria-hidden="true" />
-              <span>Available for AI/ML & Backend Roles</span>
+              <span>Open to AI/ML & Backend Internships</span>
             </div>
 
             <p className="eyebrow">AI/ML & Backend Developer</p>
@@ -51,12 +51,7 @@ export default function Hero() {
             </h1>
 
             <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-text-muted">
-              B.Tech Computer Science & Engineering student at{' '}
-              <span className="text-text-hero font-medium">IIIT Nagpur</span> building high-throughput Multi-LLM gateways,
-              multi-agent RAG architectures, and custom Transformer models from scratch with{' '}
-              <span className="font-mono text-text-hero">PyTorch</span>,{' '}
-              <span className="font-mono text-text-hero">FastAPI</span>, and{' '}
-              <span className="font-mono text-text-hero">LangGraph</span>.
+              B.Tech Computer Science & Engineering student at <span className="text-text-hero font-medium">IIIT Nagpur</span> and AI Intern at Protoplast Studio, building multi-LLM gateways, graph-augmented code retrieval, and Transformer models from scratch with <span className="font-mono text-text-hero">PyTorch</span>, <span className="font-mono text-text-hero">FastAPI</span>, and <span className="font-mono text-text-hero">LangGraph</span>.
             </p>
 
             {/* Primary Actions */}
@@ -102,46 +97,8 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right Column: Framed Spec Card */}
           <div className="lg:col-span-5">
-            <aside className="card card--on-dark !p-0">
-              <div className="flex items-center justify-between border-b-2 border-ink bg-bg-cream px-5 py-3 font-mono text-xs text-ink">
-                <span className="font-bold uppercase tracking-wider">spec: engineer.json</span>
-                <span className="chip chip--idle !py-0.5 !px-2 !text-[10px]">UTF-8</span>
-              </div>
-              <div className="p-6 font-mono text-xs sm:text-sm space-y-2.5 text-ink">
-                <p className="text-text-ink-muted">&#123;</p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"name":</span>{' '}
-                  <span>"Shubham Jadhav"</span>,
-                </p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"institute":</span>{' '}
-                  <span>"IIIT Nagpur"</span>,
-                </p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"degree":</span>{' '}
-                  <span>"B.Tech CSE"</span>,
-                </p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"cgpa":</span>{' '}
-                  <span className="font-bold">7.76</span>,
-                </p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"batch":</span>{' '}
-                  <span>"2023 - 2027"</span>,
-                </p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"codechef":</span>{' '}
-                  <span>"3-Star (1614)"</span>,
-                </p>
-                <p className="pl-4">
-                  <span className="text-accent font-bold">"status":</span>{' '}
-                  <span className="text-ok-text font-bold">"Production-Ready"</span>
-                </p>
-                <p className="text-text-ink-muted">&#125;</p>
-              </div>
-            </aside>
+            <p className="font-mono text-sm text-text-hero">B.Tech CSE, IIIT Nagpur · 2023 – 2027 · CGPA 7.76</p>
           </div>
         </div>
       </div>

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 const navLinks = [
+  { href: '#experience', label: 'Experience' },
   { href: '#skills', label: 'Skills' },
   { href: '#projects', label: 'Projects' },
   { href: '#about', label: 'About' },
@@ -36,13 +37,11 @@ export default function Navbar() {
           onClick={() => setActiveHash('#top')}
           className="font-mono text-base font-bold tracking-tight text-text-hero hover:text-accent transition-colors duration-100 flex items-center gap-1"
         >
-          <span className="text-accent">&lt;</span>
-          <span>shubham.dev</span>
-          <span className="text-accent">/&gt;</span>
+          Shubham Jadhav
         </a>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex md:items-center md:gap-8">
+        <div className="hidden lg:flex lg:items-center lg:gap-8">
           <ul className="flex items-center gap-6">
             {navLinks.map((link, i) => {
               const isActive = activeHash === link.href;
@@ -82,7 +81,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Hamburger Toggle */}
-        <div className="flex items-center md:hidden">
+        <div className="flex items-center lg:hidden">
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -105,7 +104,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden w-full border-t-2 border-white border-b-2 border-white bg-bg-dark">
+        <div className="lg:hidden w-full border-t-2 border-white border-b-2 border-white bg-bg-dark">
           <ul className="flex flex-col font-mono text-base uppercase tracking-wider">
             {navLinks.map((link, i) => (
               <li key={link.href} className="border-b border-white/20">
